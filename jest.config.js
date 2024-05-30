@@ -11,4 +11,4 @@ const customJestConfig = {
   testPathIgnorePatterns: ["<rootDir>/e2e"],
 }
 
-module.exports = createJestConfig(customJestConfig)
+module.exports = createJestConfig(customJestConfig);
